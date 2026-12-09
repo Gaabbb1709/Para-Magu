@@ -27,7 +27,7 @@ const NameInjector = (() => {
       el.textContent = CONFIG.name;
     });
     document.querySelectorAll('.letter-salutation').forEach(el => {
-      el.textContent = `Querida ${CONFIG.name},`;
+      el.textContent = `Querida Magu,`;
     });
     document.querySelectorAll('.finale-footer').forEach(el => {
       el.textContent = `Feliz cumpleaños, ${CONFIG.name}. Por todas las cosas hermosas que vienen. 🌟`;
@@ -633,7 +633,7 @@ const LetterModule = (() => {
         'Accept': 'application/json'
       },
       body: JSON.stringify({
-        message: "💌 ¡Abrió la carta de amor! ✉️💛"
+        message: "💌 ¡Abrió la carta de amor! ✉️💘"
       })
     })
       .then(response => response.json())
