@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz cumpleeee, Esmeee ✨</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- PANTALLA DE CARGA -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-text">Preparando algo…</div>
+    </div>
+  </div>
+
+  <!-- CURSOR PERSONALIZADO -->
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+
+  <!-- PROGRESO DE DESPLAZAMIENTO -->
+  <div id="scroll-progress"></div>
+
+  <!-- CONTROL DE MÚSICA -->
+  <button id="music-btn" aria-label="Activar o silenciar la música">
+    <span class="music-icon">♪</span>
+    <span class="music-label">Música</span>
+  </button>
+
+  <!-- NAVEGACIÓN -->
+  <nav id="nav">
+    <div class="nav-logo">Magu ✦</div>
+    <div class="nav-links">
+      <a href="#hero">Inicio</a>
+      <a href="#cake-section">Pastel</a>
+      <a href="#letter">Carta</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       SECCIÓN PRINCIPAL
+  ═══════════════════════════════════════════ -->
+  <section id="hero">
+    <canvas id="particle-canvas"></canvas>
+    <div class="hero-glow-follow" id="glow-follow"></div>
+
+    <div class="hero-content">
+      <div class="greeting-tag" id="time-greeting">Hoy es tu día</div>
+      <h1 class="hero-title">
+        <span class="title-line line-1">Felizzz</span>
+        <span class="title-line line-2">Cumpleañosss</span>
+        <span class="title-line line-3 italic-name">Morrr</span>
+      </h1>
+      <p class="hero-subtitle">Mi mundo se volvió mas hermoso y tranquilo el día qe te conocí.</p>
+      <button class="cta-btn" id="open-surprise-btn">
+        <span class="btn-text">Abrir</span>
+        <span class="btn-glow"></span>
+      </button>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Desliza</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SUPERPOSICIÓN DE TRANSICIÓN (para activar la sorpresa)
+  ═══════════════════════════════════════════ -->
+  <div id="transition-overlay">
+    <canvas id="confetti-canvas"></canvas>
+    <div class="transition-content">
+      <div class="surprise-emoji">🎂</div>
+      <h2 class="surprise-title">Una sorpresa solo para ti</h2>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SECCIÓN DEL PASTEL
+  ═══════════════════════════════════════════ -->
+  <section id="cake-section">
+    <div class="section-header">
+      <span class="section-tag">Pedí un deseo</span>
+      <h2 class="section-title">Apaga las velas</h2>
+    </div>
+
+    <div class="cake-scene" id="cake-scene">
+      <!-- Pastel de cumpleaños con CSS -->
+      <div class="cake-wrapper" id="cake-wrapper">
+        <div class="cake-glow-ring"></div>
+
+        <!-- Velas -->
+        <div class="candles-row" id="candles-row">
+          <div class="candle candle-pink" data-index="0">
+            <div class="candle-smoke hidden"></div>
+            <div class="candle-body"></div>
+            <div class="candle-flame">
+              <div class="flame-inner"></div>
+            </div>
+          </div>
+          <div class="candle candle-blue" data-index="1">
+            <div class="candle-smoke hidden"></div>
+            <div class="candle-body"></div>
+            <div class="candle-flame">
+              <div class="flame-inner"></div>
+            </div>
+          </div>
+          <div class="candle candle-yellow" data-index="2">
+            <div class="candle-smoke hidden"></div>
+            <div class="candle-body"></div>
+            <div class="candle-flame">
+              <div class="flame-inner"></div>
+            </div>
+          </div>
+          <div class="candle candle-green" data-index="3">
+            <div class="candle-smoke hidden"></div>
+            <div class="candle-body"></div>
+            <div class="candle-flame">
+              <div class="flame-inner"></div>
+            </div>
+          </div>
+          <div class="candle candle-orange" data-index="4">
+            <div class="candle-smoke hidden"></div>
+            <div class="candle-body"></div>
+            <div class="candle-flame">
+              <div class="flame-inner"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Capas del pastel -->
+        <div class="cake-top-layer">
+          <div class="cake-frosting-top"></div>
+          <div class="cake-sprinkles">
+            <span class="sprinkle s1"></span>
+            <span class="sprinkle s2"></span>
+            <span class="sprinkle s3"></span>
+            <span class="sprinkle s4"></span>
+            <span class="sprinkle s5"></span>
+            <span class="sprinkle s6"></span>
+          </div>
+          <span class="cake-text-decor">Felizzz cumpleeee</span>
+        </div>
+        <div class="cake-mid-layer">
+          <div class="cake-frosting-mid"></div>
+          <div class="cake-sprinkles">
+            <span class="sprinkle s1"></span>
+            <span class="sprinkle s2"></span>
+            <span class="sprinkle s3"></span>
+            <span class="sprinkle s4"></span>
+            <span class="sprinkle s5"></span>
+            <span class="sprinkle s6"></span>
+            <span class="sprinkle s7"></span>
+            <span class="sprinkle s8"></span>
+          </div>
+        </div>
+        <div class="cake-base-layer">
+          <div class="cake-frosting-base"></div>
+          <div class="cake-sprinkles">
+            <span class="sprinkle s1"></span>
+            <span class="sprinkle s2"></span>
+            <span class="sprinkle s3"></span>
+            <span class="sprinkle s4"></span>
+            <span class="sprinkle s5"></span>
+            <span class="sprinkle s6"></span>
+            <span class="sprinkle s7"></span>
+            <span class="sprinkle s8"></span>
+            <span class="sprinkle s9"></span>
+            <span class="sprinkle s10"></span>
+          </div>
+        </div>
+        <div class="cake-plate"></div>
+      </div>
+
+      <!-- Controles para soplar -->
+      <div class="blow-controls" id="blow-controls">
+        <p class="blow-hint">Toma aire y…</p>
+        <button class="blow-btn" id="blow-btn">
+          <span>💨 ¡Apaga las velas!</span>
+        </button>
+        <p class="mic-hint" id="mic-hint">o <button id="mic-btn" class="mic-link">usa tu micrófono</button></p>
+      </div>
+
+      <!-- Mensaje después del deseo -->
+      <div class="wish-message hidden" id="wish-message">
+        <p class="typewriter" id="wish-text"></p>
+      </div>
+    </div>
+
+    <!-- Lienzo de fuegos artificiales -->
+    <canvas id="fireworks-canvas"></canvas>
+  </section>
+
+
+
+  <!-- ═══════════════════════════════════════════
+       SECCIÓN DE CARTA / SOBRE
+  ═══════════════════════════════════════════ -->
+  <section id="letter">
+    <div class="section-header">
+      <span class="section-tag">Una carta para vos</span>
+      <h2 class="section-title">Solo para tus ojitos</h2>
+    </div>
+
+    <div class="envelope-scene" id="envelope-scene">
+      <div class="envelope" id="envelope">
+        <div class="env-body">
+          <div class="env-flap" id="env-flap"></div>
+          <div class="env-left-fold"></div>
+          <div class="env-right-fold"></div>
+          <div class="env-bottom-fold"></div>
+          <div class="env-seal">
+            <span>♥</span>
+          </div>
+        </div>
+        <div class="open-prompt" id="open-prompt">Toca para abrir ✉️</div>
+      </div>
+
+      <div class="letter-paper hidden" id="letter-paper">
+        <div class="letter-header">
+          <span class="letter-date" id="letter-date"></span>
+        </div>
+        <div class="letter-body">
+          <p class="letter-salutation">Querida Magu,</p>
+          <p class="letter-para" id="letter-p1"></p>
+          <p class="letter-para" id="letter-p2"></p>
+          <p class="letter-para" id="letter-p3"></p>
+          <p class="letter-sign">Con todo el amor del mundo,<br><em>Alguien que te Ama</em> 💛</p>
+        </div>
+        <div class="letter-hearts" id="letter-hearts"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       GENERADOR DE DESEOS
+  ═══════════════════════════════════════════ -->
+  <section id="wishes">
+    <div class="section-header">
+      <span class="section-tag">En este cumpleañosss</span>
+      <h2 class="section-title">Te dejo unos deseos para vosss</h2>
+    </div>
+    <div class="wishes-scene">
+      <div class="wish-display" id="wish-display">
+        <div class="wish-quote" id="wish-quote">Haz clic abajo para recibir tu deseo ✨</div>
+      </div>
+      <button class="wish-spin-btn" id="wish-spin-btn">
+        ✦ Nuevo deseo ✦
+      </button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CELEBRACIÓN FINAL
+  ═══════════════════════════════════════════ -->
+  <section id="finale">
+    <canvas id="finale-canvas"></canvas>
+    <div class="finale-content reveal-item">
+      <div class="lanterns-row" id="lanterns"></div>
+      <p class="finale-sub">De este momento al futuro —</p>
+      <h2 class="finale-title">Haces que mi mundo sea cada día<br>sea más hermoso✨</h2>
+      <p class="finale-footer">Feliz cumpleee, Esmeee. Por todas las cosas hermosas qe te esperan en este nuevo año de vida. 🌟</p>
+      <div class="balloon-row" id="balloons"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
